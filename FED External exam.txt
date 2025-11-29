@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Details</title>
+
+  <style>
+    .card {
+      width: 300px;
+      margin: 30px auto;
+      padding: 20px;
+      text-align: center;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .profile {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card" id="studentCard">
+    <!-- Student info will be inserted using JavaScript -->
+  </div>
+
+  <script>
+   
+    const student = {
+      name: "Swetha Nerella",
+      rollNo: "21CS123",
+      department: "Computer Science",
+      image: "profile.png" // place image in same folder
+    };
+
+    const card = document.getElementById("studentCard");
+    card.innerHTML = `
+      <img src="${student.image}" class="profile" alt="Profile Image">
+      <h2>${student.name}</h2>
+      <p><strong>Roll No:</strong> ${student.rollNo}</p>
+      <p><strong>Department:</strong> ${student.department}</p>
+    `;
+  </script>
+
+</body>
+</html>
